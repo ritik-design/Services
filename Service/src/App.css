@@ -1,0 +1,59 @@
+.Back{
+  background-image: url(./Homepage/Body/image1.png);
+  
+  background-repeat: no-repeat;
+
+ 
+}
+@media(max-width:1440px){
+  .Back{
+    background-size:contain;
+    
+    
+
+  }
+@media(max-width:1108px){
+  .Back{
+    background-image: url(./Homepage/Body/image.png);
+
+  }
+}
+
+}
+
+
+
+
+ @media(max-width:426px){
+  .Word{
+    padding-top: 25px;
+    justify-content: start;
+    font-size:20px;
+  }
+} 
+@media(min-width:427px) and (max-width:769px){
+  .Word{
+   justify-content:start;
+   padding-top:2.5rem;
+   font-size:1.5rem;
+
+}
+} 
+@media(max-width:426px){
+  .Header{
+    height: 50px;
+  }
+}
+@media(min-width:425px) and (max-width:640px){
+  .header{
+    height:60px;
+  }
+}
+
+ @media(min-width:768px){
+  .Word{
+    padding-top: 4.5rem;
+    justify-content: start;
+    font-size:3.5rem;
+  }
+ }
